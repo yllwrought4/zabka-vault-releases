@@ -1,10 +1,10 @@
 {
-  "latestVersion": "1.2.0",
-  "minVersionCode": 1,
-  "minIosBuild": 1,
-  "releasedAtMs": 0,
+  "latestVersion": "1.2.1",
+  "minVersionCode": 18,
+  "minIosBuild": 7,
+  "releasedAtMs": 1797027860000,
   "graceHours": 0,
   "offlineMaxHours": 36,
-  "androidApkUrl": "",
-  "changelog": ""
+  "androidApkUrl": "https://github.com/yllwrought4/zabka-vault-releases/releases/download/v1.2.1/ZabkaVault-v1.2.1.apk",
+  "changelog": "• Wymagane podanie nicku z Telegrama przy starcie (oraz zmiana w Ustawieniach)\n• Autopatcher 1-klik i obsługa blokady starszych wersji\n• Tryb ukrywania kodów i PIN-ów pod screeny + przeciąganie kolejności zakładek"
 }

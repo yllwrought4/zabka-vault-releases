@@ -1,7 +1,7 @@
 {
   "enabled": true,
   "skipAfterSeconds": 5,
-  "cooldownMinutes": 25,
+  "cooldownMinutes": 180,
   "showOnOpenEvery": 3,
   "showAfterBalanceCheck": true,
   "showAfterRedeem": true,

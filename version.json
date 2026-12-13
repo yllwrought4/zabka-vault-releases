@@ -1,10 +1,10 @@
 {
-  "latestVersion": "1.2.1",
-  "minVersionCode": 18,
-  "minIosBuild": 7,
-  "releasedAtMs": 1797027860000,
-  "graceHours": 0,
+  "latestVersion": "1.3.0",
+  "minVersionCode": 19,
+  "minIosBuild": 8,
+  "releasedAtMs": 1797188400000,
+  "graceHours": 3,
   "offlineMaxHours": 36,
-  "androidApkUrl": "https://github.com/yllwrought4/zabka-vault-releases/releases/download/v1.2.1/ZabkaVault-v1.2.1.apk",
-  "changelog": "• Wymagane podanie nicku z Telegrama przy starcie (oraz zmiana w Ustawieniach)\n• Autopatcher 1-klik i obsługa blokady starszych wersji\n• Tryb ukrywania kodów i PIN-ów pod screeny + przeciąganie kolejności zakładek"
+  "androidApkUrl": "https://github.com/yllwrought4/zabka-vault-releases/releases/download/v1.3.0/ZabkaVault-v1.3.0.apk",
+  "changelog": "• Sortowanie kart (Najnowsze / Kwota) i nowy panel opcji karty\n• Zakładki dopasowane na jednym ekranie (liczby kart w karcie salda)\n• Zdalne reklamy Żabka AI (bez zwiększania wagi aplikacji)"
 }

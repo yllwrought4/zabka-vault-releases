@@ -1,0 +1,29 @@
+{
+  "enabled": true,
+  "skipAfterSeconds": 5,
+  "cooldownMinutes": 25,
+  "showOnOpenEvery": 3,
+  "showAfterBalanceCheck": true,
+  "showAfterRedeem": true,
+  "excludeOwner": true,
+  "ads": [
+    {
+      "id": "ad_01",
+      "title": "Reklama · Żabka AI #1",
+      "url": "https://github.com/yllwrought4/zabka-vault-releases/releases/download/ads-v1/ad_01.mp4",
+      "sizeBytes": 2918986
+    },
+    {
+      "id": "ad_02",
+      "title": "Reklama · Żabka AI #2",
+      "url": "https://github.com/yllwrought4/zabka-vault-releases/releases/download/ads-v1/ad_02.mp4",
+      "sizeBytes": 5456476
+    },
+    {
+      "id": "ad_03",
+      "title": "Reklama · Żabka AI #3",
+      "url": "https://github.com/yllwrought4/zabka-vault-releases/releases/download/ads-v1/ad_03.mp4",
+      "sizeBytes": 441603
+    }
+  ]
+}

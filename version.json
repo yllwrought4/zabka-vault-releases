@@ -6,5 +6,5 @@
   "graceHours": 2,
   "offlineMaxHours": 36,
   "androidApkUrl": "https://github.com/yllwrought4/zabka-vault-releases/releases/download/v1.3.0/ZabkaVault-v1.3.0.apk",
-  "changelog": "• Sortowanie kart (Najnowsze / Kwota) i nowy panel opcji karty\n• Zakładki dopasowane na jednym ekranie (liczby kart w karcie salda)\n• Zdalne reklamy Żabka AI (bez zwiększania wagi aplikacji)"
+  "changelog": "• Sortowanie kart (Najnowsze / Kwota) i nowy wysuwany panel opcji karty\n• Wszystkie 3 zakładki na jednym ekranie (licznik kart w górnym nagłówku)\n• Porządki w Ustawieniach oraz mała niespodzianka w aplikacji"
 }

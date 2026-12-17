@@ -1,12 +1,12 @@
 {
-    "latestVersion": "1.4",
-    "latestVersionCode": 21,
-    "latestIosBuild": 10,
+    "latestVersion": "1.4.1",
+    "latestVersionCode": 22,
+    "latestIosBuild": 11,
     "minVersionCode": 21,
     "minIosBuild": 10,
-    "releasedAtMs": 1797473400000,
+    "releasedAtMs": 1797475600000,
     "graceHours": 0,
     "offlineMaxHours": 36,
-    "androidApkUrl": "https://github.com/yllwrought4/zabka-vault-releases/releases/download/v1.4/KARCIOSZKA-v1.4.apk",
-    "changelog": "• Świąteczny motyw na zakładce Wszystkie (możliwość przełączenia w Wyglądzie)\n• Zaktualizowane ustawienia podzielone na zakładki oraz ukryty zbędny domyślny PIN\n• Rozmyte tło popupów i płynniejsze animacje przejść (Android & iOS)\n• Wymagana aktualizacja do wersji 1.4"
+    "androidApkUrl": "https://github.com/yllwrought4/zabka-vault-releases/releases/download/v1.4.1/KARCIOSZKA-v1.4.1.apk",
+    "changelog": "• Drobne usprawnienia interfejsu i płynności działania\n• Opcjonalna aktualizacja dla chętnych (wersja 1.4 działa bez zmian)"
 }

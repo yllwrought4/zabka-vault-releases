@@ -1,12 +1,12 @@
 {
-    "latestVersion":  "1.4.2",
-    "latestVersionCode":  23,
-    "latestIosBuild":  12,
-    "minVersionCode":  23,
-    "minIosBuild":  12,
-    "releasedAtMs":  1797854140394,
-    "graceHours":  0,
-    "offlineMaxHours":  36,
-    "androidApkUrl":  "https://github.com/yllwrought4/zabka-vault-releases/releases/download/v1.4.2/KARCIOSZKA-v1.4.2.apk",
-    "changelog":  "• Powrót promocji Batony 20 zł (21.12–27.12.2026, karty ważne do 30.01.2027) z kalkulatorem punktów i produktami\n• Nowa sekcja Konkurs Milka + odświeżona ciemna ikona aplikacji\n• Poprawki interfejsu i płynniejsze odtwarzanie klipów"
+    "latestVersion": "1.5.1",
+    "latestVersionCode": 26,
+    "latestIosBuild": 12,
+    "minVersionCode": 26,
+    "minIosBuild": 12,
+    "releasedAtMs": 1797869323227,
+    "graceHours": 0,
+    "offlineMaxHours": 36,
+    "androidApkUrl": "https://github.com/yllwrought4/zabka-vault-releases/releases/download/v1.5.1/KARCIOSZKA-v1.5.1.apk",
+    "changelog": "• Auto-skan bezpośrednich kart „Odebrane karty” (Żabka & Mondelez) z auto-klikiem Pokaż PIN\n• 1-klik Auto-odbiór Mondelez (Udostępnianie danych, Zaczynamy?, blokada 24 pkt i auto-odbiór na mapie)\n• Tryb Kasa, presety koszyka, przebudowany panel Auto-odbioru i poprawki UI"
 }

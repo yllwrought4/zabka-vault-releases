@@ -1,14 +1,14 @@
 {
-  "latestVersion": "2.0",
-  "latestVersionCode": 24,
-  "minVersionCode": 24,
-  "releasedAtMs": 1797473400000,
-  "graceHours": 0,
-  "offlineMaxHours": 48,
-  "enforceOfflineLimit": true,
-  "blocked": false,
-  "blockedMessage": "",
-  "expiresAtMs": 1799794799000,
-  "androidApkUrl": "https://github.com/yllwrought4/zabka-vault-releases/releases/download/drukareczka-v2.0/DRUKARECZKA.apk",
-  "changelog": "• Nowa nazwa DRUKARECZKA app i świąteczny motyw (z opcją powrotu do Kokosa)\n• Podawanie nicku na starcie oraz wskazówka dot. kart Revolut / ZEN / Wise\n• Rozmyte tło popupów, płynne przejścia i odświeżone ustawienia z zakładkami\n• Wbudowany PDF oraz wybór/rotacja plików w okienku\n• Pełna aktualizacja iOS do v2.0 (wymagana aktualizacja)"
+    "latestVersion":  "2.2.5",
+    "latestVersionCode":  31,
+    "minVersionCode":  31,
+    "releasedAtMs":  1797873829426,
+    "graceHours":  0,
+    "offlineMaxHours":  48,
+    "enforceOfflineLimit":  true,
+    "blocked":  false,
+    "blockedMessage":  "",
+    "expiresAtMs":  1799794799000,
+    "androidApkUrl":  "https://github.com/yllwrought4/zabka-vault-releases/releases/download/drukareczka-v2.2.5/DRUKARECZKA.apk",
+    "changelog":  "• Nowy panel Import / Eksport kart (.json, kompatybilny z DRUKARZ.PL)\n• Nowe motywy kolorystyczne oraz pełne dostosowanie trybu jasnego i ciemnego\n• Checker dostępności drukarki (wykrywanie nieczynnych drukarek)\n• Usprawnienia resetu IP, Shizuku i stabilności drukowania"
 }

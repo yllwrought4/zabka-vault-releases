@@ -1,12 +1,12 @@
 {
-    "latestVersion": "1.4.1",
-    "latestVersionCode": 22,
-    "latestIosBuild": 11,
-    "minVersionCode": 21,
-    "minIosBuild": 10,
-    "releasedAtMs": 1797475600000,
-    "graceHours": 0,
-    "offlineMaxHours": 36,
-    "androidApkUrl": "https://github.com/yllwrought4/zabka-vault-releases/releases/download/v1.4.1/KARCIOSZKA-v1.4.1.apk",
-    "changelog": "• Drobne usprawnienia interfejsu i płynności działania\n• Opcjonalna aktualizacja dla chętnych (wersja 1.4 działa bez zmian)"
+    "latestVersion":  "1.4.2",
+    "latestVersionCode":  23,
+    "latestIosBuild":  12,
+    "minVersionCode":  23,
+    "minIosBuild":  12,
+    "releasedAtMs":  1797854140394,
+    "graceHours":  0,
+    "offlineMaxHours":  36,
+    "androidApkUrl":  "https://github.com/yllwrought4/zabka-vault-releases/releases/download/v1.4.2/KARCIOSZKA-v1.4.2.apk",
+    "changelog":  "• Powrót promocji Batony 20 zł (21.12–27.12.2026, karty ważne do 30.01.2027) z kalkulatorem punktów i produktami\n• Nowa sekcja Konkurs Milka + odświeżona ciemna ikona aplikacji\n• Poprawki interfejsu i płynniejsze odtwarzanie klipów"
 }

@@ -1,12 +1,12 @@
 {
-    "latestVersion":  "1.5.3",
-    "latestVersionCode":  30,
-    "latestIosBuild":  15,
-    "minVersionCode":  30,
-    "minIosBuild":  15,
-    "releasedAtMs":  1797910001515,
+    "latestVersion":  "1.5.4",
+    "latestVersionCode":  31,
+    "latestIosBuild":  16,
+    "minVersionCode":  31,
+    "minIosBuild":  16,
+    "releasedAtMs":  1797912771362,
     "graceHours":  0,
     "offlineMaxHours":  36,
-    "androidApkUrl":  "https://github.com/yllwrought4/zabka-vault-releases/releases/download/v1.5.3/KARCIOSZKA-v1.5.3.apk",
-    "changelog":  "• Poprawione rozpoznawanie kart bezpośrednich 30 zł (Czekolady) vs 20 zł (Batony / Mondelez) oraz auto-korekta kart 30 zł\n• Nowa kategoria pliku JSON dla Batony 20 zł / Mondelez oraz eksport 1-klikiem wg konkretnej kategorii na Androidzie i iOS\n• Usprawnienia stabilności i obsługi ustawień urządzenia"
+    "androidApkUrl":  "https://github.com/yllwrought4/zabka-vault-releases/releases/download/v1.5.4/KARCIOSZKA-v1.5.4.apk",
+    "changelog":  "• Obsługa indywidualnych uprawnień panelu Konkursu Milki (Premium)\n• Usprawnienia stabilności i synchronizacji ustawień urządzenia"
 }

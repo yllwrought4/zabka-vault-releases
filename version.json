@@ -1,12 +1,12 @@
 {
-    "latestVersion":  "1.5.7",
-    "latestVersionCode":  34,
-    "latestIosBuild":  16,
-    "minVersionCode":  32,
-    "minIosBuild":  16,
-    "releasedAtMs":  1797947754851,
-    "graceHours":  0,
-    "offlineMaxHours":  36,
-    "androidApkUrl":  "https://github.com/yllwrought4/zabka-vault-releases/releases/download/v1.5.7/KARCIOSZKA-v1.5.7.apk",
-    "changelog":  "• Pełna obsługa Multiple Accounts (com.excelliance.multiaccounts + pluginy 64-bit) w Auto-skanie i Auto-odbiorze Mondelez\n• Dodatkowe wsparcie dla Parallel Space oraz szybki przycisk otwierania Multiple Accounts w panelu Auto-skanu i na zakładce Batony 20 zł"
+  "latestVersion": "1.5.8",
+  "latestVersionCode": 35,
+  "latestIosBuild": 16,
+  "minVersionCode": 32,
+  "minIosBuild": 16,
+  "releasedAtMs": 1797965842293,
+  "graceHours": 0,
+  "offlineMaxHours": 36,
+  "androidApkUrl": "https://github.com/yllwrought4/zabka-vault-releases/releases/download/v1.5.8/KARCIOSZKA-v1.5.8.apk",
+  "changelog": "• Konkurs Milka domyślnie zablokowany (dostęp nadawany indywidualnie przez właściciela)\n• Ścisła blokada importu JSON Mondelez wyłącznie na kampanię Batony 20 zł"
 }

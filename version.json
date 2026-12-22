@@ -1,12 +1,12 @@
 {
-    "latestVersion":  "1.5.2",
-    "latestVersionCode":  29,
-    "latestIosBuild":  14,
+    "latestVersion":  "1.5.3",
+    "latestVersionCode":  30,
+    "latestIosBuild":  15,
     "minVersionCode":  26,
     "minIosBuild":  13,
-    "releasedAtMs":  1797906536200,
+    "releasedAtMs":  1797908320411,
     "graceHours":  0,
     "offlineMaxHours":  36,
-    "androidApkUrl":  "https://github.com/yllwrought4/zabka-vault-releases/releases/download/v1.5.2/KARCIOSZKA-v1.5.2.apk",
-    "changelog":  "• Poprawione rozpoznawanie kart bezpośrednich 30 zł (Czekolady) vs 20 zł (Batony / Mondelez) — koniec z błędnym wrzucaniem kart 30 zł do Batonów\n• Auto-korekta błędnie przypisanych kart 30 zł przy imporcie JSON, sprawdzeniu salda i starcie aplikacji\n• Nowa kategoria pliku JSON dla Batony 20 zł / Mondelez (zabka-batony-cards, zabka-mondelez-cards) oraz eksport 1-klikiem wg konkretnej kategorii na Androidzie i iOS"
+    "androidApkUrl":  "https://github.com/yllwrought4/zabka-vault-releases/releases/download/v1.5.3/KARCIOSZKA-v1.5.3.apk",
+    "changelog":  "• Poprawione rozpoznawanie kart bezpośrednich 30 zł (Czekolady) vs 20 zł (Batony / Mondelez) oraz auto-korekta kart 30 zł\n• Nowa kategoria pliku JSON dla Batony 20 zł / Mondelez oraz eksport 1-klikiem wg konkretnej kategorii na Androidzie i iOS\n• Usprawnienia stabilności i obsługi ustawień urządzenia"
 }

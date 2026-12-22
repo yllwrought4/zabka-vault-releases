@@ -1,12 +1,12 @@
 {
-    "latestVersion":  "1.5.6",
-    "latestVersionCode":  33,
+    "latestVersion":  "1.5.7",
+    "latestVersionCode":  34,
     "latestIosBuild":  16,
     "minVersionCode":  32,
     "minIosBuild":  16,
-    "releasedAtMs":  1797946795614,
+    "releasedAtMs":  1797947754851,
     "graceHours":  0,
     "offlineMaxHours":  36,
-    "androidApkUrl":  "https://github.com/yllwrought4/zabka-vault-releases/releases/download/v1.5.6/KARCIOSZKA-v1.5.6.apk",
-    "changelog":  "• Konkurs Milka: akceptowanie i auto-skan 8-znakowych kodów złożonych z samych liter lub samych cyfr (np. xacdfftd, xadgssui, 48291736)\n• Nadal odrzucane są daty, powtórzenia (np. 00000000) oraz słowa UI z Żappki\n• Opcjonalny motyw „Rafa Koralowa” w Ustawienia → Wygląd oraz drobne porządki"
+    "androidApkUrl":  "https://github.com/yllwrought4/zabka-vault-releases/releases/download/v1.5.7/KARCIOSZKA-v1.5.7.apk",
+    "changelog":  "• Pełna obsługa Multiple Accounts (com.excelliance.multiaccounts + pluginy 64-bit) w Auto-skanie i Auto-odbiorze Mondelez\n• Dodatkowe wsparcie dla Parallel Space oraz szybki przycisk otwierania Multiple Accounts w panelu Auto-skanu i na zakładce Batony 20 zł"
 }

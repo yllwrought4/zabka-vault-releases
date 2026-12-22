@@ -1,12 +1,12 @@
 {
-    "latestVersion":  "1.5.4",
-    "latestVersionCode":  31,
+    "latestVersion":  "1.5.5",
+    "latestVersionCode":  32,
     "latestIosBuild":  16,
     "minVersionCode":  31,
     "minIosBuild":  16,
-    "releasedAtMs":  1797912771362,
+    "releasedAtMs":  1797938588344,
     "graceHours":  0,
     "offlineMaxHours":  36,
-    "androidApkUrl":  "https://github.com/yllwrought4/zabka-vault-releases/releases/download/v1.5.4/KARCIOSZKA-v1.5.4.apk",
-    "changelog":  "• Obsługa indywidualnych uprawnień panelu Konkursu Milki (Premium)\n• Usprawnienia stabilności i synchronizacji ustawień urządzenia"
+    "androidApkUrl":  "https://github.com/yllwrought4/zabka-vault-releases/releases/download/v1.5.5/KARCIOSZKA-v1.5.5.apk",
+    "changelog":  "• Poprawka auto-skanu batonów (20 zł): stabilniejsze odkrywanie PIN-u (koniec z losowym „Brak PIN-u”)\n• Pewniejsze przełączanie i odczyt obu kart na wolniejszych WebView i 2Accounts\n• Ochrona przed przerwaniem skanu w trakcie przejścia między kartami"
 }

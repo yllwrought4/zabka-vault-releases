@@ -1,12 +1,12 @@
 {
-    "latestVersion":  "1.5.5",
-    "latestVersionCode":  32,
+    "latestVersion":  "1.5.6",
+    "latestVersionCode":  33,
     "latestIosBuild":  16,
     "minVersionCode":  32,
     "minIosBuild":  16,
-    "releasedAtMs":  1797938588344,
+    "releasedAtMs":  1797946795614,
     "graceHours":  0,
     "offlineMaxHours":  36,
-    "androidApkUrl":  "https://github.com/yllwrought4/zabka-vault-releases/releases/download/v1.5.5/KARCIOSZKA-v1.5.5.apk",
-    "changelog":  "• Poprawka auto-skanu batonów (20 zł): stabilniejsze odkrywanie PIN-u (koniec z losowym „Brak PIN-u”)\n• Pewniejsze przełączanie i odczyt obu kart na wolniejszych WebView i 2Accounts\n• Ochrona przed przerwaniem skanu w trakcie przejścia między kartami"
+    "androidApkUrl":  "https://github.com/yllwrought4/zabka-vault-releases/releases/download/v1.5.6/KARCIOSZKA-v1.5.6.apk",
+    "changelog":  "• Konkurs Milka: akceptowanie i auto-skan 8-znakowych kodów złożonych z samych liter lub samych cyfr (np. xacdfftd, xadgssui, 48291736)\n• Nadal odrzucane są daty, powtórzenia (np. 00000000) oraz słowa UI z Żappki\n• Opcjonalny motyw „Rafa Koralowa” w Ustawienia → Wygląd oraz drobne porządki"
 }

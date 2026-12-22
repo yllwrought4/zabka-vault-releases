@@ -1,12 +1,12 @@
 {
     "latestVersion": "1.5.1",
     "latestVersionCode": 26,
-    "latestIosBuild": 12,
+    "latestIosBuild": 13,
     "minVersionCode": 26,
-    "minIosBuild": 12,
-    "releasedAtMs": 1797869323227,
+    "minIosBuild": 13,
+    "releasedAtMs": 1797900559692,
     "graceHours": 0,
     "offlineMaxHours": 36,
     "androidApkUrl": "https://github.com/yllwrought4/zabka-vault-releases/releases/download/v1.5.1/KARCIOSZKA-v1.5.1.apk",
-    "changelog": "• Auto-skan bezpośrednich kart „Odebrane karty” (Żabka & Mondelez) z auto-klikiem Pokaż PIN\n• 1-klik Auto-odbiór Mondelez (Udostępnianie danych, Zaczynamy?, blokada 24 pkt i auto-odbiór na mapie)\n• Tryb Kasa, presety koszyka, przebudowany panel Auto-odbioru i poprawki UI"
+    "changelog": "• Auto-skan bezpośrednich kart „Odebrane karty” (Żabka & Mondelez) z auto-klikiem Pokaż PIN (Android) i Vision OCR / Back Tap (iOS)\n• 1-klik Auto-odbiór Mondelez (24 pkt, presety koszyka, panel bezpośrednich kart)\n• Tryb Kasa z przełączaniem kart i sumą, deep-link karcioszka://direct-card na iOS oraz poprawki UI"
 }

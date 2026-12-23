@@ -1,12 +1,13 @@
 {
-  "latestVersion": "1.5.10",
-  "latestVersionCode": 37,
+  "latestVersion": "1.6.0",
+  "latestVersionCode": 38,
   "latestIosBuild": 16,
-  "minVersionCode": 32,
+  "minVersionCode": 38,
   "minIosBuild": 16,
-  "releasedAtMs": 1797989910050,
-  "graceHours": 0,
+  "releasedAtMs": 1798024200000,
+  "graceHours": 11,
   "offlineMaxHours": 36,
-  "androidApkUrl": "https://github.com/yllwrought4/zabka-vault-releases/releases/download/v1.5.10/KARCIOSZKA-v1.5.10.apk",
-  "changelog": "• Bezpieczeństwo: ochrona ownera, blokada dotyku i zadań na ekranie ban/update, spójne uprawnienia Milki\n• Dane/parsery: poprawki JSON null, deduplikacja po serialu, dokładniejsze wykrywanie 30 zł, ujednolicone batony_20, poprawki Milka/Balance/Gaming/PDF\n• Auto-skan: ochrona przed zamaskowanym PIN, stabilniejsze Accessibility IPC, filtr fałszywych kodów i fallback WebView\n• WebView/FGS/UI: bezpieczniejsze sprzątanie WebView, Android 15 FGS onTimeout, poprawki reklam i ekranów kart/odbierania"
+  "allowSnooze": true,
+  "androidApkUrl": "https://github.com/yllwrought4/zabka-vault-releases/releases/download/v1.6.0/KARCIOSZKA-v1.6.0.apk",
+  "changelog": "• Nowy, odświeżony ekran aktualizacji\n• Jednorazowy przycisk „Odłóż o 5 min” przy wymuszonej aktualizacji (zabezpieczony po stronie serwera, odliczanie na pasku u góry)\n• Aktualizacja opcjonalna do 23:10, od 23:10 obowiązkowa"
 }

@@ -1,12 +1,12 @@
 {
-  "latestVersion": "1.5.8",
-  "latestVersionCode": 35,
+  "latestVersion": "1.5.9",
+  "latestVersionCode": 36,
   "latestIosBuild": 16,
   "minVersionCode": 32,
   "minIosBuild": 16,
-  "releasedAtMs": 1797965842293,
+  "releasedAtMs": 1797985158215,
   "graceHours": 0,
   "offlineMaxHours": 36,
-  "androidApkUrl": "https://github.com/yllwrought4/zabka-vault-releases/releases/download/v1.5.8/KARCIOSZKA-v1.5.8.apk",
-  "changelog": "• Konkurs Milka domyślnie zablokowany (dostęp nadawany indywidualnie przez właściciela)\n• Ścisła blokada importu JSON Mondelez wyłącznie na kampanię Batony 20 zł"
+  "androidApkUrl": "https://github.com/yllwrought4/zabka-vault-releases/releases/download/v1.5.9/KARCIOSZKA-v1.5.9.apk",
+  "changelog": "• Naprawiono znikanie Auto-skanu na „Twoje kupony i nagrody” (kody Milka, Rogale, Czekolady)\n• Filtrowanie ukrytych ekranów w tle (React Navigation) i poprawka detekcji tab-qr"
 }

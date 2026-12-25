@@ -1,13 +1,13 @@
 {
-  "latestVersion": "1.6.0",
-  "latestVersionCode": 38,
-  "latestIosBuild": 16,
-  "minVersionCode": 38,
-  "minIosBuild": 16,
-  "releasedAtMs": 1798024200000,
-  "graceHours": 11,
-  "offlineMaxHours": 36,
-  "allowSnooze": true,
-  "androidApkUrl": "https://github.com/yllwrought4/zabka-vault-releases/releases/download/v1.6.0/KARCIOSZKA-v1.6.0.apk",
-  "changelog": "• Nowy, odświeżony ekran aktualizacji\n• Jednorazowy przycisk „Odłóż o 5 min” przy wymuszonej aktualizacji (zabezpieczony po stronie serwera, odliczanie na pasku u góry)\n• Aktualizacja opcjonalna do 23:10, od 23:10 obowiązkowa"
+    "latestVersion":  "1.6.1",
+    "latestVersionCode":  39,
+    "latestIosBuild":  16,
+    "minVersionCode":  39,
+    "minIosBuild":  16,
+    "releasedAtMs":  1798159895657,
+    "graceHours":  0,
+    "offlineMaxHours":  36,
+    "allowSnooze":  true,
+    "androidApkUrl":  "https://github.com/yllwrought4/zabka-vault-releases/releases/download/v1.6.1/KARCIOSZKA-v1.6.1.apk",
+    "changelog":  "• Odświeżony ekran karty (numer karty pod kodem, saldo pod kartą i PIN-em)\n• Nowy wygląd Ustawień oraz odświeżony motyw Coral Reef\n• Poprawki stabilności i wydajności"
 }

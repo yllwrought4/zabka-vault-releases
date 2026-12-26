@@ -9,5 +9,5 @@
     "offlineMaxHours":  36,
     "allowSnooze":  true,
     "androidApkUrl":  "https://github.com/yllwrought4/zabka-vault-releases/releases/download/v1.6.2/KARCIOSZKA-v1.6.2.apk",
-    "changelog":  "• Nowa, odświeżona stylistyka całej aplikacji i nowe motywy (m.in. Grafit Mono, Pure OLED, Coral Reef)\n• Płynne przesuwanie górnego paska nazw zakładek podczas swipe\u0027owania ekranów\n• Odświeżony ekran karty przy kasie (numer pod kodem, saldo pod kartą i PIN-em) oraz nowe Ustawienia\n• Pełna aktualizacja iOS v1.6.2 + poprawki stabilności i wydajności"
+    "changelog":  "• Nowa, odświeżona stylistyka całej aplikacji i nowe motywy (m.in. Grafit Mono, Pure OLED, Coral Reef)\n• Możliwość swipe\u0027owania zakładek w lewo i w prawo wraz z płynnym przesuwaniem górnego paska nazw\n• Odświeżony ekran karty przy kasie (numer pod kodem, saldo pod kartą i PIN-em) oraz nowe Ustawienia\n• Pełna aktualizacja iOS v1.6.2 + poprawki stabilności i wydajności"
 }

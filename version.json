@@ -9,5 +9,5 @@
     "offlineMaxHours":  36,
     "allowSnooze":  true,
     "androidApkUrl":  "https://github.com/yllwrought4/zabka-vault-releases/releases/download/v1.6.4/KARCIOSZKA-v1.6.4.apk",
-    "changelog":  "• Opcja pozostawienia reklam Żabka AI (zwykła częstotliwość, bez trybu extreme) w oknie datku i w Ustawieniach\n• Poprawki stabilności i wydajności"
+    "changelog":  "• Opcja pozostawienia reklam Żabka AI w oknie datku i w Ustawieniach\n• Poprawki stabilności i wydajności"
 }

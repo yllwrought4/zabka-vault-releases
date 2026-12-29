@@ -1,13 +1,13 @@
 {
-    "latestVersion":  "1.6.3",
-    "latestVersionCode":  41,
+    "latestVersion":  "1.6.4",
+    "latestVersionCode":  42,
     "latestIosBuild":  17,
     "minVersionCode":  41,
     "minIosBuild":  16,
-    "releasedAtMs":  1798552942494,
+    "releasedAtMs":  1798555435060,
     "graceHours":  0,
     "offlineMaxHours":  36,
     "allowSnooze":  true,
-    "androidApkUrl":  "https://github.com/yllwrought4/zabka-vault-releases/releases/download/v1.6.3/KARCIOSZKA-v1.6.3.apk",
-    "changelog":  "• Odświeżony interfejs oraz poprawki płynności i stabilności aplikacji\n• Usprawnienia obsługi kart i ustawień\n• Aktualizacja obowiązkowa dla wersji Android"
+    "androidApkUrl":  "https://github.com/yllwrought4/zabka-vault-releases/releases/download/v1.6.4/KARCIOSZKA-v1.6.4.apk",
+    "changelog":  "• Opcja pozostawienia reklam Żabka AI (zwykła częstotliwość, bez trybu extreme) w oknie datku i w Ustawieniach\n• Poprawki stabilności i wydajności"
 }
